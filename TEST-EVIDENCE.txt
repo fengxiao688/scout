@@ -1,0 +1,20 @@
+== GET /healthz
+{"ok": true}
+== POST /ask
+{"briefing": {"id": "69764ce20140", "question": "What is a Fly.io Sprite?", "answer": "# Briefing: What is a Fly.io Sprite?\n\nTL;DR: Mock finding, end to end.\n\n- The agent searched, read, and filed this.\n\n## Sources\n- https://example.com/mock-source", "sources": [{"title": "Mock Result", "url": "https://example.com/mock-source"}], "created_at": 1795836016}, "reply": "Done — your briefing is on the shelf.", "sources": [{"title": "Mock Result", "url": "https://example.com/mock-source"}]}
+== GET /api/briefings
+[{"id": "69764ce20140", "question": "What is a Fly.io Sprite?", "created_at": 1795836016, "source_count": 1}]
+== briefing file persisted on disk
+69764ce20140.json
+{
+  "id": "69764ce20140",
+  "question": "What is a Fly.io Sprite?",
+  "answer": "# Briefing: What is a Fly.io Sprite?\n\nTL;DR: Mock finding, end to end.\n\n- The agent searched, read, and filed this.\n\n## Sources\n- https://example.com/mock-source",
+  "sources": [
+    {
+      "title": "Mock Result",
+      "url": "https://example.com/mock-source"
+    }
+  ],
+  "created_at": 1795836016
+}
