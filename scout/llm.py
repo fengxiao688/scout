@@ -29,7 +29,7 @@ class LLM:
         if tools:
             payload["tools"] = tools
             payload["tool_choice"] = "auto"
-        resp = self.connector.post("/chat/completions", payload, timeout=90.0)
+        resp = self.connector.post("/v1/chat/completions", payload, timeout=90.0)
         choices = resp.get("choices") or []
         if not choices:
             raise GatewayError(f"LLM returned no choices: {str(resp)[:300]}")
