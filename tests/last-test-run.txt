@@ -1,0 +1,11 @@
+test_ask_produces_saved_sourced_briefing (test_scout.AgentEndToEndTest.test_ask_produces_saved_sourced_briefing) ... ok
+test_connector_post_search (test_scout.GatewayDiscoveryTest.test_connector_post_search) ... ok
+test_find_connector_skips_unconfigured (test_scout.GatewayDiscoveryTest.test_find_connector_skips_unconfigured) ... ok
+test_list_connectors_shape (test_scout.GatewayDiscoveryTest.test_list_connectors_shape) ... ok
+test_ask_flow_over_http (test_scout.ServerTest.test_ask_flow_over_http) ... ok
+test_healthz_and_homepage (test_scout.ServerTest.test_healthz_and_homepage) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.061s
+
+OK
